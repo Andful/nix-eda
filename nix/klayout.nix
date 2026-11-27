@@ -28,7 +28,7 @@
   qt6Packages,
   which,
   perl,
-  (python3.withPackages (ps: with ps; [ tkinter ])),
+  python3,
   ruby,
   gnused,
   curl,
@@ -148,7 +148,9 @@ clangStdenv.mkDerivation {
       inherit lib;
       inherit buildEnv;
       inherit makeBinaryWrapper;
-    };
+    } (ps: [
+      ps.tkinter
+    ]);
   };
 
   meta = with lib; {
