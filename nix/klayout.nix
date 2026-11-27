@@ -70,7 +70,7 @@ clangStdenv.mkDerivation {
   nativeBuildInputs = [
     which
     perl
-    (python3.withPackages (ps: with ps; [ setuptools ]))
+    (python3.withPackages (ps: with ps; [ setuptools tkinter ]))
     ruby
     gnused
     qt6.wrapQtAppsHook
